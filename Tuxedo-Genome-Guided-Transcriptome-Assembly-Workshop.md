@@ -1,8 +1,6 @@
 # Genome-based RNA-Seq analysis using the Tuxedo package
 
 The following details the steps involved in:
-
-The following details the steps involved in:
 *	Aligning RNA-Seq reads to a genome using Tophat
 *	Assembling transcript structures from read alignments using Cufflinks
 *	Visualizing reads and transcript structures using IGV
